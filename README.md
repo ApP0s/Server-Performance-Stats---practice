@@ -1,9 +1,11 @@
 # Server-Performance-Stats---practice
 
-instruction of using
-1. download this script
-2. Make the Script Executable
-   - by defualt, new files do not have execution permissions.
-   - using chmod +x (nameofyourscript.sh) to give permissions.
-3. execution by ./(nameofyourscript.sh)
-https://roadmap.sh/projects/server-stats
+[roadmap.sh project](https://roadmap.sh/projects/server-stats)
+
+## Instruction of using
+
+1. Download this script
+2. Make the script executable
+   - By default, new files do not have execution permission.
+   - Use `chmod +x server-stats.sh` to give permission.
+3. Run it with `./server-stats.sh`
